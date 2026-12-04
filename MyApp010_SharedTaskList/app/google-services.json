@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "921137333803",
+    "project_id": "sharedtaskslist2026",
+    "storage_bucket": "sharedtaskslist2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921137333803:android:09533ff05fbd752094cc6e",
+        "android_client_info": {
+          "package_name": "com.messenger.myapp010_sharedtasklist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgwcSYvIbn28wZRA7ohjUdS7Xqz7EMbxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
