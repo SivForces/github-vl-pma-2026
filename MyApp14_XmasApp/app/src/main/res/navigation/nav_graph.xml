@@ -8,6 +8,40 @@
     <fragment
         android:id="@+id/menuFragment"
         android:name="com.messenger.myapp14_xmasapp.MenuFragment"
-        android:label="fragment_menu"
+        android:label="Menu"
         tools:layout="@layout/fragment_menu" />
+
+    <fragment
+        android:id="@+id/gameFragment"
+        android:name="com.messenger.myapp14_xmasapp.GameFragment"
+        android:label="Game"
+        tools:layout="@layout/fragment_game">
+        <action
+            android:id="@+id/action_game_to_result"
+            app:destination="@id/resultFragment"
+            app:popUpTo="@id/gameFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.messenger.myapp14_xmasapp.ResultFragment"
+        android:label="Result"
+        tools:layout="@layout/fragment_result">
+        <action
+            android:id="@+id/action_result_to_game"
+            app:destination="@id/gameFragment"
+            app:popUpTo="@id/resultFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_result_to_menu"
+            app:destination="@id/menuFragment"
+            app:popUpTo="@id/menuFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recordsFragment"
+        android:name="com.messenger.myapp14_xmasapp.RecordsFragment"
+        android:label="Records"
+        tools:layout="@layout/fragment_records" />
 </navigation>
